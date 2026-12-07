@@ -1,0 +1,13 @@
+проверка наличия версии пайтон:
+python --version
+
+установка пайтон через терминал:
+winget install Python.Python.3.14
+
+установка с официального сайта:
+https://www.python.org/downloads/
+
+запуск кода через терминал:
+python file.py
+
+

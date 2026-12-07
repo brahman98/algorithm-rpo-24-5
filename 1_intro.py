@@ -5,8 +5,8 @@
 # # типы данных
 name = 'Viktor'
 age = 28
-# height = 185.5
-# is_student = True
+height = 185.5
+is_student = True
 
 print("Имя:", name, "Возраст:", age)
 print(f"Имя - {name}, возраст - {age}")
