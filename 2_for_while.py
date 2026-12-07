@@ -9,24 +9,24 @@
 
 # FOR
 # range(старт, конец, шаг)
-# for i in range(5):
-#     print(i)
+for i in range(5):
+    print(i)
 
-# for i in range(3, 31, 3):
-#     print(i)
+for i in range(3, 31, 3):
+    print(i)
 
 # break and continue
-# while True:
-#     number = int(input("Введите число: "))
-#     if number == 0:
-#         print("zero")
-#         break
-#     print(f"Вы ввели число {number}")
+while True:
+    number = int(input("Введите число: "))
+    if number == 0:
+        print("zero")
+        break
+    print(f"Вы ввели число {number}")
 
-# for i in range(1, 6):
-#     if i == 3:
-#         continue
-#     print(i)
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
 
 
 # # угадай число - мини-задача
@@ -56,7 +56,7 @@ import random
 
 one = 0
 two = 0
-for i in range(100000):
+for i in range(1000):
     num = random.randint(1, 10)
     if num == 1:
         one += 1
@@ -64,3 +64,4 @@ for i in range(100000):
         two += 1
 print(one)
 print(two)
+

@@ -10,10 +10,10 @@ is_student = True
 
 print("Имя:", name, "Возраст:", age)
 print(f"Имя - {name}, возраст - {age}")
-# print(type(name))
-# print(type(age))
-# print(type(height))
-# print(type(is_student))
+print(type(name))
+print(type(age))
+print(type(height))
+print(type(is_student))
 
 # # арифметика
 # a = int(input('a: '))
@@ -55,17 +55,17 @@ elif score >= 50:
 else:
     print("Неудовлетворительно")
 
-age = 20
-if age >= 18 and age <= 30:
-    print('Возраст от 18 до 30')
+# age = 20
+# if age >= 18 and age <= 30:
+#     print('Возраст от 18 до 30')
 
-day = input('Введите день недели: ')
-if day == 'суббота' or day == 'воскресенье':
-    print('выходной')
+# day = input('Введите день недели: ')
+# if day == 'суббота' or day == 'воскресенье':
+#     print('выходной')
 
-is_student = False
-if not is_student:
-    print('Не студент')
+# is_student = False
+# if not is_student:
+#     print('Не студент')
 
 # ПРАКТИКА
 # Задача 1 - калькулятор

@@ -10,4 +10,7 @@ https://www.python.org/downloads/
 запуск кода через терминал:
 python file.py
 
+GitHub репозиторий преподавателя:
+https://github.com/brahman98/algorithm-rpo-24-5
+
 
